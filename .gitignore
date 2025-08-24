@@ -1,0 +1,21 @@
+# Bỏ qua các thư mục chứa file do bot tạo ra
+/Image/
+/Sound/
+/Video/
+/Temp/
+
+# Bỏ qua các file credentials và token cực kỳ nhạy cảm
+/YTB/Account/
+/Input/myjson.json
+google_creds.json
+
+# Bỏ qua các file cache của Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Bỏ qua các file môi trường ảo (nếu có)
+.venv/
+venv/
+env/ 

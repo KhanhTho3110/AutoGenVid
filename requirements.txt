@@ -1,0 +1,10 @@
+python-telegram-bot[job-queue]==21.0.1
+nest-asyncio
+pandas
+openpyxl
+requests
+google-generativeai
+google-cloud-aiplatform
+Pillow
+google-auth-oauthlib
+google-api-python-client
